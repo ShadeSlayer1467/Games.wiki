@@ -38,7 +38,7 @@ Each game is implemented using a modular and reusable approach. A base ConsoleGa
 
 * **Modularity**: Games are organized into separate projects within the solution, making it easy to add or modify individual games without affecting others, as well as the ability to add any DLL that implements the ConsoleGame class to be added to the EXE directory and be played.
 * **Singleton Pattern**: A singleton pattern is used for random number generation, ensuring consistent and efficient random operations across all games.
-## Contributing
+# Contributing
 Contributions to this repository are welcome! If you have suggestions for new games or improvements to existing ones, feel free to fork the repository and submit a pull request. Make sure to follow the existing code style and include detailed commit messages.
 
 Feel free to explore the code, play the games, and contribute to making this repository a fun and educational resource for C# developers!
