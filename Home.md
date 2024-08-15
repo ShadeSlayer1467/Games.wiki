@@ -1,14 +1,15 @@
-This repository hosts a simple Pong MonoGame and a collection of console games developed in C# using console-based implementations. Each game is designed to run smoothly in a console environment, providing a simple yet engaging experience. Below, you'll find a brief overview of the games included in this repository, along with instructions on how to play them and details about their implementations.
+# My C# Console Games Engine
+This repository hosts a collection of console games developed in C# using console-based implementations. Each game is designed to run smoothly in a console environment, providing a simple yet engaging experience. Below, you'll find a brief overview of the games included in this repository, along with instructions on how to play them and details about their implementations.
 
 # Games Included
 ## 2048
 
-***Description**: A console-based implementation of the popular sliding block puzzle game. The objective is to combine tiles with the same number to create a tile with the number 2048.
-***Key Features**:
+* **Description**: A console-based implementation of the popular sliding block puzzle game. The objective is to combine tiles with the same number to create a tile with the number 2048.
+* **Key Features**:
     Implemented using an abstract ConsoleGame class.
     Utilizes a simple UI with ASCII art for the game board.
     High score tracking within the game session.
-***Controls**: Use W, A, S, D to move the tiles up, left, down, and right, respectively.
+* **Controls**: Use W, A, S, D to move the tiles up, left, down, and right, respectively.
 ## Tic Tac Toe
 
 * **Description**: A classic two-player Tic Tac Toe game implemented for the console. The game is played on a 3x3 grid.
@@ -27,6 +28,9 @@ This repository hosts a simple Pong MonoGame and a collection of console games d
 * **Status**: Planned for future development.
 # Running the Games
 To play any of the games in this repository:
+Go to [Releases](https://github.com/ShadeSlayer1467/Games/releases/) to download the latest Release
+
+## Or Self Compile
 
 1. Clone the repository to your local machine.
 2. Open the solution in Visual Studio or your preferred C# IDE.
