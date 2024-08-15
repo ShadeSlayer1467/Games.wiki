@@ -48,7 +48,7 @@ Contributions to this repository are welcome! If you have suggestions for new ga
 # License
 This project is licensed under the MIT License. See the LICENSE file for more details.
 
-### Feel free to explore the code, play the games, and contribute to making this repository a fun and educational resource for C# developers!
+**Feel free to explore the code, play the games, and contribute to making this repository a fun and educational resource for C# developers!**
 
 
 
