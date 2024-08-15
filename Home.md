@@ -41,7 +41,10 @@ Each game is implemented using a modular and reusable approach. A base ConsoleGa
 # Contributing
 Contributions to this repository are welcome! If you have suggestions for new games or improvements to existing ones, feel free to fork the repository and submit a pull request. Make sure to follow the existing code style and include detailed commit messages.
 
-Feel free to explore the code, play the games, and contribute to making this repository a fun and educational resource for C# developers!
+# License
+This project is licensed under the MIT License. See the LICENSE file for more details.
+
+### Feel free to explore the code, play the games, and contribute to making this repository a fun and educational resource for C# developers!
 
 
 
